@@ -145,13 +145,6 @@ Open `Amazon Sales.pbix` using Microsoft Power BI Desktop to explore the interac
 
 **E-commerce / Retail Analytics**
 
-## 👤 Author
-
-**Rahul Gupta**
-
-- LinkedIn: [Rahul Gupta](https://www.linkedin.com/posts/rahul-gupta-0b10bb21b_analyzing-amazon-sales-data-activity-6914799832943525888-xm6O?utm_source=linkedin_share&utm_medium=member_desktop_web)
-- Video Presentation: [YouTube](https://youtu.be/JcMVNsBByhY)
-
 ## 📝 Problem Statement
 
 Sales management has gained critical importance in meeting increasing competition and improving distribution methods to reduce costs and increase profits. This project addresses the need for data-driven insights in sales management by:
@@ -172,12 +165,6 @@ Sales management has gained critical importance in meeting increasing competitio
 
 ## 📄 License
 
-This project is available for educational and analytical purposes.
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
-
----
+This project is available for educational and analytical purposes
 
 **Note:** This analysis is part of a business intelligence project focused on understanding e-commerce sales patterns and improving sales management strategies.
